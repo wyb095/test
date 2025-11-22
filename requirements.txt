@@ -1,0 +1,32 @@
+# --- 核心 AI 栈 (最容易冲突的部分) ---
+# LangChain 0.2+ 生态需要较新的 Pydantic
+langchain>=0.2.0
+langchain-openai
+langgraph
+openai>=1.30.0
+pydantic>=2.7.4
+
+# --- 基础工具 ---
+python-dotenv>=1.0.0
+aiohttp>=3.9.1
+typing-extensions>=4.9.0
+requests>=2.31.0
+
+# --- 数据科学与金融 ---
+# 放宽版本，避免与其他库依赖冲突
+pandas>=2.0.3
+numpy>=1.24.3
+newsapi-python>=0.2.7
+# Backtrader 比较老，如果后续报错，可能需要降级 matplotlib，暂时先保持默认
+backtrader>=1.9.78.123
+
+# --- Web 应用 & 可视化 ---
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# --- 数据处理 ---
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+textblob>=0.17.1
+python-dateutil>=2.8.2
+pytz>=2023.3
